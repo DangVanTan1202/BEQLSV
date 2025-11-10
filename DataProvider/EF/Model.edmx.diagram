@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="36d407940d344653a101b4be4d8d3d98" Name="Diagram1" ZoomLevel="55">
+        <EntityTypeShape EntityType="QuanLyTruongHocModel.ChucNang" Width="1.5" PointX="0.75" PointY="4.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="QuanLyTruongHocModel.DiemSo" Width="1.5" PointX="13.125" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="QuanLyTruongHocModel.GiangVien" Width="1.5" PointX="9.25" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="QuanLyTruongHocModel.LoaiTk" Width="1.5" PointX="0.75" PointY="7.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="QuanLyTruongHocModel.LopHoc" Width="1.5" PointX="3" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="QuanLyTruongHocModel.MonHoc" Width="1.5" PointX="17.25" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="QuanLyTruongHocModel.PhanQuyen_LoaiTK" Width="1.5" PointX="3" PointY="6.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="QuanLyTruongHocModel.SinhVien" Width="1.5" PointX="5.25" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="QuanLyTruongHocModel.sysdiagram" Width="1.5" PointX="5.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="QuanLyTruongHocModel.User" Width="1.5" PointX="3" PointY="11" IsExpanded="true" />
+        <AssociationConnector Association="QuanLyTruongHocModel.FK_PhanQuyen_ChucNang" ManuallyRouted="false" />
+        <AssociationConnector Association="QuanLyTruongHocModel.FK_DiemSo_GiangVien" ManuallyRouted="false" />
+        <AssociationConnector Association="QuanLyTruongHocModel.FK_DiemSo_MonHoc" ManuallyRouted="false" />
+        <AssociationConnector Association="QuanLyTruongHocModel.FK_DiemSo_SinhVien" ManuallyRouted="false" />
+        <AssociationConnector Association="QuanLyTruongHocModel.FK_GiangVien_User" ManuallyRouted="false" />
+        <AssociationConnector Association="QuanLyTruongHocModel.FK_MonHoc_GiangVien" ManuallyRouted="false" />
+        <AssociationConnector Association="QuanLyTruongHocModel.FK_PhanQuyen_LoaiTK" ManuallyRouted="false" />
+        <AssociationConnector Association="QuanLyTruongHocModel.FK_User_LoaiTk" ManuallyRouted="false" />
+        <AssociationConnector Association="QuanLyTruongHocModel.FK_MonHoc_LopHoc" ManuallyRouted="false" />
+        <AssociationConnector Association="QuanLyTruongHocModel.FK_SinhVien_LopHoc" ManuallyRouted="false" />
+        <AssociationConnector Association="QuanLyTruongHocModel.FK_SinhVien_User" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
